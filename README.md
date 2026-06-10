@@ -291,6 +291,41 @@ Potential enhancements for production deployment:
 ## Screenshots
 
 Screenshots of queries, logs, and agent responses are available in the `screenshots/` folder for proof of functionality.
+## Live Deployment
+
+Deployment URL:
+
+https://tara-finance-agent-mwxd.onrender.com
+
+Health Check:
+
+https://tara-finance-agent-mwxd.onrender.com/health
+
+List Agent:
+
+https://tara-finance-agent-mwxd.onrender.com/api/agents
+
+### Live Deployment Screenshot
+
+![Live Deployment](screenshots/13-live-deployment.png)
+
+Example Agent Request:
+
+POST
+
+https://tara-finance-agent-mwxd.onrender.com/api/agents/tara-agent/generate
+
+Body:
+
+{
+  "messages": [
+    {
+      "role": "user",
+      "content": "What is my total portfolio value?"
+    }
+  ]
+}
+
 ## Author
 
 Nivedita Sargar
